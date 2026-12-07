@@ -1,6 +1,7 @@
 import Navigation from "./components/Navigation"
 import Home from "./components/Home"
 import About from "./components/About"
+import Favorites from "./components/Favorites"
 import Skills from "./components/Skills"
 import Achievements from "./components/Achievements"
 import Footer from "./components/Footer"
@@ -10,6 +11,7 @@ export default function App() {
       <Navigation></Navigation>
       <Home></Home>
       <About></About>
+      <Favorites></Favorites>
       <Skills></Skills>
       <Achievements></Achievements>
       <Footer></Footer>

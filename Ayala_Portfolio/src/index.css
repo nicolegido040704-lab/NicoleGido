@@ -291,6 +291,38 @@ section {
   background: var(--blue);
 }
 
+.fav-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+.fav-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(6, 42, 107, 0.12);
+}
+.fav-img {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  background: var(--sky);
+  color: #fff;
+}
+.fav-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fav-card h3 {
+  padding: 1rem 1.25rem 0;
+  color: var(--blue);
+}
+.fav-card ul {
+  padding: 0.5rem 1.25rem 1.25rem;
+  list-style: none;
+}
+
+
 .achievements {
   display: grid;
   gap: 1rem;
@@ -328,6 +360,12 @@ section {
   display: block;
   margin-top: 2rem;
   opacity: 0.7;
+}
+
+@media (min-width: 768px) {
+  .fav-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards side by side */
+  }
 }
 
 
