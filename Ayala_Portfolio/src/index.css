@@ -291,6 +291,34 @@ section {
   background: var(--blue);
 }
 
+.hobbies {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 per row on phones */
+  gap: 1rem;
+  list-style: none;
+}
+.hobbies li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 1rem;
+  border-radius: 16px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--ice);
+  transition: transform 0.3s ease;
+}
+.hobbies li:hover {
+  transform: translateY(-4px);
+}
+.hobby-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+
 .fav-grid {
   display: grid;
   gap: 1.5rem;
@@ -365,6 +393,10 @@ section {
 @media (min-width: 768px) {
   .fav-grid {
     grid-template-columns: repeat(3, 1fr); /* 3 cards side by side */
+  }
+
+  .hobbies {
+    grid-template-columns: repeat(4, 1fr); /* 4 in a row */
   }
 }
 
